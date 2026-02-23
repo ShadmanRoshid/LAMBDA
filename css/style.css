@@ -1,0 +1,437 @@
+* {
+  padding: 0;
+  margin: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+img {
+  vertical-align: middle;
+}
+a {
+  text-decoration: none;
+}
+ul,
+ol {
+  list-style-type: none;
+}
+body {
+}
+p {
+}
+.wrapper_full {
+  width: 100%;
+}
+.wrapper {
+  width: 1250px;
+  margin: 0 auto;
+}
+.display_flex {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* main body part starts here */
+.hero {
+  background: url(../img/hero.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.logo {
+  width: 240px;
+  padding: 10px 0px;
+}
+.menu {
+  width: 910px;
+}
+.web,
+.menu ul {
+  justify-content: flex-end;
+}
+/* .menu ul li a i, */
+.web,
+.menu ul li {
+  float: left;
+}
+.menu ul li a {
+  display: block;
+  padding: 50px 50px 40px 0px;
+  color: #ffffff;
+  font-weight: 700;
+  transition: all linear 0.4s;
+  font-size: 21px;
+  font-family: "Gentium Book Plus";
+}
+.web {
+  width: 100px;
+}
+.web ul li a {
+  display: block;
+  padding: 59px 0px 50px 13px;
+  color: #dab33e;
+  font-weight: 700;
+  transition: all linear 0.4s;
+}
+/* hero part start here */
+.hero_content {
+  width: 1250px;
+  margin: 0 auto;
+  padding: 120px 40px 138px;
+  text-align: center;
+}
+.hero_heading {
+  width: 100%;
+  font-size: 73px;
+  font-family: "Yeseva One";
+  padding: 10px 0px;
+  color: #ffffff;
+}
+.hero_icon {
+  width: 100%;
+  padding: 30px 0px 40px;
+}
+.hero_button a {
+  display: inline-block;
+  text-align: center;
+  border: 1px solid #fff;
+  font-size: 18px;
+  color: #ffffff;
+  padding: 20px 60px;
+  text-transform: uppercase;
+  transition: all linear 0.3s;
+  font-family: "Lato";
+  background: rgba(255, 255, 255, 0.2);
+}
+.hero_button a:first-child {
+  margin-right: 30px;
+}
+.hero_button a:hover {
+  background: rgba(0, 0, 0, 0.6);
+  color: #ffffff;
+  border: 1px solid #000;
+}
+/* hero ends hereeeeeee */
+
+/* art_of_food starts here */
+.art_of_food {
+  background: url(../img/food_menu.png);
+  background-size: cover;
+}
+.art_content {
+  width: 540px;
+  padding: 100px 0px;
+  float: left;
+  text-align: center;
+}
+.art_img {
+  width: 710px;
+  padding: 90px 100px 70px 70px;
+  float: left;
+}
+
+.content_heading {
+  color: #cc9900;
+  font-size: 36px;
+  padding: 10px 0px 15px;
+  font-family: "Yeseva One";
+}
+.content_icon {
+  padding-bottom: 35px;
+}
+.content_para {
+  color: #4c4c4c;
+  font-family: "Lato";
+  font-size: 16px;
+  line-height: 2;
+  padding-bottom: 52px;
+}
+.content_img {
+  background-size: cover;
+}
+/* Igredient part starts here*/
+.igredient_part {
+  background: url(../img/part3_background.png);
+  background-size: cover;
+  padding: 100px 40px;
+}
+.igredient_content {
+  width: 570px;
+  background: rgba(0, 0, 0, 0.6);
+  text-align: center;
+  padding: 70px 75px;
+}
+.igredient_part .display_flex {
+  justify-content: flex-end;
+}
+
+.Igredient_heading {
+  color: #fff;
+  font-size: 36px;
+  padding: 10px 0px 25px;
+  font-family: "Yeseva One";
+}
+.Igredient_icon {
+  padding-bottom: 35px;
+}
+.Igredient_para {
+  color: #fff;
+  font-family: "Lato";
+  font-size: 16px;
+  line-height: 2;
+  padding-bottom: 75px;
+}
+.igredient_img img {
+  padding: 0px 10px;
+}
+
+/* order paret starts here */
+
+.order_part {
+  background: url(../img/order_menu_background.png);
+  padding: 100px;
+  background-size: cover;
+}
+
+.order-price {
+  float: right;
+}
+
+.order_content {
+  width: 430px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.order_content:nth-child(1),
+.order_content:nth-child(3) {
+  margin-right: 190px;
+  margin-left: 100px;
+}
+.order_content:nth-child(2),
+.order_content:nth-child(4) {
+  margin-right: 100px;
+}
+
+.order_heading {
+  color: #cc9900;
+  font-size: 36px;
+  padding: 8px 0px 30px;
+  font-family: "Yeseva One";
+}
+.order_icon {
+  padding-bottom: 30px;
+}
+.order_info {
+  text-align: left;
+  color: #cc9900;
+  font-family: "Lato";
+  font-size: 21px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid #cc9900;
+}
+.order_para {
+  text-align: left;
+  color: #4c4c4c;
+  font-family: "Lato";
+  font-size: 16px;
+  padding-top: 15px;
+  padding-bottom: 30px;
+}
+
+/*  review part starts here */
+.review_part {
+  background: url(../img/review_background.png);
+  background-size: cover;
+  padding: 100px 150px;
+}
+.review_content {
+  width: 570px;
+  background: rgba(0, 0, 0, 0.8);
+  text-align: center;
+  padding: 0px 60px;
+}
+.review_part .display_flex {
+  justify-content: center;
+}
+
+.review_heading {
+  color: #fff;
+  font-size: 36px;
+  padding: 75px 0px 35px;
+  font-family: "Yeseva One";
+  font-weight: 400;
+}
+.review_icon {
+  padding-bottom: 35px;
+}
+.review_para {
+  color: #fff;
+  font-family: "Gentium Book Plus" "Lato";
+  font-size: 25px;
+  line-height: 1.4;
+}
+.review_quote {
+  font-size: 18px;
+  color: #fff;
+  font-family: "Gentium Book Plus" "Lato";
+  padding: 50px 0px 70px;
+}
+
+
+/* last_part starts here */
+.last_part {
+    background: url(../img/order_menu_background.png);
+    background-size: cover;
+    padding: 100px 40px;
+}
+.last_par_img{
+    width: 570px;
+}
+.last_par_img img{
+    width: 275px;
+    padding: 0px 20px;
+    background-size: cover;
+}
+
+.last_content {
+    width: 610px;
+    padding: 0px 70px;
+    text-align: center;
+
+    /* flex: 1 1 50%;
+    clear: both; */
+}
+
+.last_heading {
+    font-size: 32px;
+    color: #cc9900;
+    font-family: "Yeseva One";
+}
+.last_design {
+    padding: 18px 0px 25px;
+}
+.last_para {
+
+}
+
+.last_para p {
+    color: #000;
+    line-height: 1.4;
+    font-size: 16px;
+    padding-bottom: 12px;
+}
+.last_para p:last-child {
+    padding-bottom: 35px;
+}
+
+
+/* form  */
+
+
+/* ayepart thekeee */
+.booking-form {
+    display: flex;
+    flex-direction: column;
+}
+
+.form-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    width: 48%;
+    /* width: 200px; */
+}
+/* ayetukkkkkkkkkk */
+
+label {
+    margin-bottom: 5px;
+    font-family: "Open Sans";
+    font-weight: 700;
+    color: #c9a131;
+    text-align: left;
+}
+
+input, select {
+    padding: 6px;
+    font-size: 16px;
+    color: #7c7c7c;
+    font-family: "Open Sans";
+    font-style: italic;
+    border: 1px solid #c8c6c6;
+}
+input:hover,
+select:hover {
+    border: 1px solid #c9a131;
+}
+    /* border: 1px solid #7c7c7c; */
+
+
+input [type="date"] {
+    cursor: pointer;
+}
+
+button.submit-btn {
+    background-color: #c9a131;
+    color: white;
+     font-size: 16px;
+    cursor: pointer;
+    font-family: "Open Sans";
+    padding: 10px;
+    border: none;
+   
+    margin-top: 30px;
+}
+
+button.submit-btn:hover {
+    background-color: #b38b4b;
+}
+
+
+/* footer part starts herreeee */
+.footer {
+    background: #191919;
+    padding: 52px 40px;
+    text-align: center;
+}
+
+.about_us {
+    float: left;
+    width: 370px;
+    margin-left: 40px;
+    margin-right: 100px;
+}
+
+.opening_hour {
+    float: left;
+    width: 230px;
+    margin-right: 90px;
+}
+.loaction {
+    float: left;
+    width: 230px;
+    margin-right: 90px;
+}
+
+
+.footer_h3{
+  color: #fefefe;
+  font-size: 21px;
+  font-family: "Yeseva One";
+}
+
+.footer_img {
+  padding-bottom: 35px;
+}
+.footer_p {
+  color: #fff;
+  font-family: "Open Sans";
+  font-size: 16px;
+  line-height: 1.4;
+}
+.footer_p span{
+    font-family: "Open Sans";
+    font-weight: 700;
+}
